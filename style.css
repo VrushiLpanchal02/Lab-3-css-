@@ -1,0 +1,143 @@
+/* basic page setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f1020;
+  color: white;
+}
+
+/* navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #15162b;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #7c5cff;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+/* student info */
+.student-info {
+  padding: 20px 60px;
+  background: #1a1b33;
+  border-bottom: 1px solid #2d2f55;
+}
+
+.student-info p {
+  margin-bottom: 6px;
+  color: #cfcfe6;
+}
+
+/* hero section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  min-height: 75vh;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.small-text {
+  color: #7c5cff;
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.description {
+  font-size: 18px;
+  color: #cfcfe6;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #7c5cff;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+/* image placeholder */
+.hero-image {
+  width: 420px;
+  height: 320px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-image p {
+  color: #cfcfe6;
+}
+
+/* footer */
+.footer {
+  text-align: center;
+  padding: 18px;
+  background: #15162b;
+  color: #cfcfe6;
+}
+
+/* responsive design */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .student-info {
+    text-align: center;
+  }
+}
